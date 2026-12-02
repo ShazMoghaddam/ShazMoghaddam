@@ -2,9 +2,9 @@
 
 # Hi, I'm Shaz
 
-Python and AI engineer based in London. I build data platforms that take messy, real-world input and turn it into something deployed, tested and usable: LLM-powered document extraction, ML anomaly detection, and analytics dashboards on FastAPI and Plotly Dash.
+Python Developer · Data Scientist · AI & ML, based in London. I build data platforms that take messy, real-world input and turn it into something deployed, tested and usable: LLM-powered document extraction, ML anomaly detection, and analytics dashboards on FastAPI and Plotly Dash.
 
-Trained through Imperial College London's Data Science Bootcamp (96% average). I also publish open-source tools, including [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), a charting library for the web and Python on npm and PyPI, and [Orbs](https://github.com/ShazMoghaddam/orbs), morphing dot animations for the web on npm. Looking for ML/AI engineering and data roles in London or remote.
+Trained through Imperial College London's Data Science Bootcamp (96% average). I also publish open-source tools, including [Bezel Film](https://github.com/ShazMoghaddam/bezel-film), which lets any coding agent make short narrated films in code, and [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), a charting library for the web and Python, with four packages on npm and one on PyPI. Recent data work includes [Wall Street in Charts](https://github.com/ShazMoghaddam/wall-street-in-charts), six Wall Street giants from their SEC filings with Monte Carlo scenarios to 2035. Looking for ML/AI engineering and data roles in London, remote or internationally.
 
 [Portfolio](https://shazmoghaddam.github.io) · [LinkedIn](https://www.linkedin.com/in/shazmoghaddam/) · [DEV](https://dev.to/shazmoghaddam) · [Medium](https://medium.com/@shaz.moghaddam) · [Reddit](https://www.reddit.com/user/Aggravating_Pie2373/) · shaz.moghaddam@gmail.com
 
@@ -33,6 +33,16 @@ The core knows nothing about any real place: each region and peril is a plug-in 
 300+ tests · [Live site](https://perilmap.vercel.app) · charts drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)
 
 `Python` `FastAPI` `NumPy` `rasterio` `Next.js` `React` `TypeScript` `MapLibre` `Bezel Charts` `Google Cloud Run` `Vercel` `Playwright` `GitHub Actions`
+
+### [Wall Street in Charts](https://shazmoghaddam.github.io/wall-street-in-charts/): six Wall Street giants, from SEC filings to 2035
+
+JPMorgan Chase, Goldman Sachs, Morgan Stanley, BlackRock, Vanguard and State Street, told through their SEC filings from 2015 to 2025. One pipeline pulls company results, segment figures, earnings releases and 13F holdings from the SEC, plus rates and market levels from FRED, and builds a one-page report of nine findings and 43 charts in light and dark. JPMorgan's revenue nearly doubled to $182.4bn, BlackRock's assets tripled to $14.0 trillion, and the Big Three now hold 18.6% of all US public company shares, up from 14.9%.
+
+Forecasts to 2030 and 2035 come from simple driver models and 10,000 Monte Carlo runs with a fixed seed, shown as fan charts of bad, middling and good scenarios. In a backtest trained to 2020, what actually happened in 2021 to 2025 fell inside the range 78% of the time. Every figure and sentence is worked out in code, and the tests fail if a data refresh makes a sentence untrue. Not financial advice.
+
+9 findings · 43 charts · [Live report](https://shazmoghaddam.github.io/wall-street-in-charts/) · charts drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)
+
+`Python` `pandas` `SEC EDGAR` `FRED` `Monte Carlo` `Bezel Charts` `pytest` `GitHub Actions`
 
 ### [VoltEdge](https://github.com/Moghaddam-Labs/voltedge): energy intelligence platform
 
@@ -78,17 +88,21 @@ Logistic regression model predicting loan default risk on Lending Club data. Wit
 
 ## Open source
 
-**[Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts):** charts that look finished the moment you add them. [![npm](https://img.shields.io/npm/v/bezel-charts?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-charts) [![PyPI](https://img.shields.io/pypi/v/bezel-charts?label=PyPI&color=16A884)](https://pypi.org/project/bezel-charts/) Sixteen chart tiles drawn in pure SVG, each one HTML tag: sparklines, lines with real date axes and log scales, areas, bars, bars and a line on two axes, waterfalls, histograms, box plots, a scatter plot with a trend line and Pearson's r, rings, donuts, gauges, progress bars, bullet charts and an activity heatmap. Build a chart in the Studio from a CSV, Excel or JSON file, paste one line into any site, or export it as a static SVG for a README or slide. Data can be set straight from JavaScript, and clicks on any bar, point or slice fire events, from the mouse or the keyboard. Light and dark themes, any locale, accessible to screen readers, about 26 kB gzipped for all sixteen, with no dependencies.
+**[Bezel Film](https://github.com/ShazMoghaddam/bezel-film):** your coding agent can now make narrated films in code. [![npm](https://img.shields.io/npm/v/bezel-film?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-film) Describe a film to any coding agent, such as Claude Code, Cursor or Codex, and it writes each scene in code; Bezel Film adds a natural voiceover, captions, charts, music and sound effects, and renders it. 21 styles, from whiteboard and chalkboard to pop-up book, manga, origami and neon, plus timelines, roadmaps and world maps, with Bezel Charts built in. One command makes every version for TikTok, Reels, Shorts, LinkedIn, X and YouTube, each with its own cover image. Point it at a repo or README and it drafts a film about the project. Everything runs on your own computer after a one-time setup, with no accounts or API keys, and its own promo film was made with it. `npx bezel-film init` · [npm](https://www.npmjs.com/package/bezel-film) · [How I built it](https://dev.to/shazmoghaddam/i-built-bezel-film-your-coding-agent-can-now-make-narrated-films-in-code-1hc)
 
-The same sixteen charts are a Python package: `pip install bezel-charts`, then one line draws a chart straight from a pandas DataFrame, in a notebook or saved as an SVG. The Python output is tested byte for byte against the browser version in CI, npm and PyPI always ship the same version, and releases publish themselves from a Git tag with npm provenance. [Live Studio](https://shazmoghaddam.github.io/bezel-charts/site/) · [npm](https://www.npmjs.com/package/bezel-charts) · [PyPI](https://pypi.org/project/bezel-charts/) · [How I built it](https://dev.to/shazmoghaddam/charts-that-look-finished-the-moment-you-add-them-54jd)
+`Node.js` `TypeScript` `Playwright` `ffmpeg` `Kokoro TTS` `Bezel Charts` `npm`
+
+**[Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts):** charts that look finished the moment you add them. [![npm](https://img.shields.io/npm/v/bezel-charts?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-charts) [![PyPI](https://img.shields.io/pypi/v/bezel-charts?label=PyPI&color=16A884)](https://pypi.org/project/bezel-charts/) Eighteen chart tiles drawn in pure SVG, each one HTML tag: sparklines, lines with real date axes and log scales, fan charts with shaded forecast ranges, areas, bars, bars and a line on two axes, waterfalls, histograms, box plots, a scatter plot with a trend line and Pearson's r, a treemap, a matrix, rings, donuts, gauges, progress bars, bullet charts and an activity heatmap. Build a chart in the Studio from a CSV, Excel or JSON file, paste one line into any site, or export it as a static SVG for a README or slide. Data can be set straight from JavaScript, and clicks on any bar, point or slice fire events, from the mouse or the keyboard. Light and dark themes, any locale, accessible to screen readers, about 35 kB gzipped for all eighteen, with no dependencies.
+
+The same eighteen charts are a Python package: `pip install bezel-charts`, then one line draws a chart straight from a pandas DataFrame, in a notebook or saved as an SVG. The Python output is tested byte for byte against the browser version in CI, npm and PyPI always ship the same version, and releases publish themselves from a Git tag with npm provenance. A shared workflow redraws the charts in the 14 repos that use it whenever it updates. [Live Studio](https://shazmoghaddam.github.io/bezel-charts/site/) · [npm](https://www.npmjs.com/package/bezel-charts) · [PyPI](https://pypi.org/project/bezel-charts/) · [How I built it](https://dev.to/shazmoghaddam/charts-that-look-finished-the-moment-you-add-them-54jd)
 
 `JavaScript` `Web Components` `SVG` `Python` `pandas` `npm` `PyPI`
 
-**[Hunchy](https://github.com/ShazMoghaddam/hunchy):** a free quiz for any get-together. 1,200+ questions in 18 subjects, and every answer shows a short fact and its source: country and science facts are only used where two independent datasets agree, maths is worked out by code, and anything that can change says when it was last checked. Higher or lower, yes or no, or pick one, with a daily ten that's the same for everyone, three lives, and Hunch-off for up to six players on one phone, plus 100 original jokes between rounds. It works offline as an installable web app and updates itself, with dark and light looks, keyboard play and screen reader support, and no accounts or tracking. 51 tests check every question, answer and joke on each pull request. [Play it](https://shazmoghaddam.github.io/hunchy/)
+**[Hunchy](https://github.com/ShazMoghaddam/hunchy):** a free quiz for any get-together. 2,300+ questions in 18 subjects, and every answer shows a short fact and its source: country and science facts are only used where two independent datasets agree, maths is worked out by code, and anything that can change says when it was last checked. Higher or lower, yes or no, or pick one, with a daily ten that's the same for everyone, three lives, and Hunch-off for up to six players on one phone, plus 200 original jokes between rounds. It works offline as an installable web app and updates itself, with dark and light looks, keyboard play and screen reader support, and no accounts or tracking. Automated tests check every question, answer and joke on each pull request. [Play it](https://shazmoghaddam.github.io/hunchy/)
 
 `JavaScript` `HTML` `CSS` `Service Worker` `Python` `pytest` `GitHub Actions`
 
-**[Bezel](https://github.com/ShazMoghaddam/bezel):** open-source clock, calendar and weather tiles, inspired by Apple's StandBy widgets. Five zero-dependency web components drawn in vectors, so they look the same at 120 px or across a 4K screen, with a Studio to design a tile and share it as a link, automatic dark mode, live weather from Open-Meteo and `.ics` calendar feeds. About 25 KB gzipped. [Live Studio](https://shazmoghaddam.github.io/bezel/site/) · [How I built it](https://dev.to/shazmoghaddam/apple-took-a-bite-out-of-theirs-so-i-made-the-whole-apple-bezel-open-source-clock-calendar-and-3o72)
+**[Bezel](https://github.com/ShazMoghaddam/bezel):** open-source clock, calendar and weather tiles, inspired by Apple's StandBy widgets. [![npm](https://img.shields.io/npm/v/bezel-tiles?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-tiles) Five zero-dependency web components drawn in vectors, so they look the same at 120 px or across a 4K screen, with a Studio to design a tile and share it as a link, automatic dark mode, live weather from Open-Meteo and `.ics` calendar feeds, plus a dual time zone clock with a metal frame and six watch faces, from scrambled numbers to a collage of words. `npm i bezel-tiles`, about 25 KB gzipped. [Live Studio](https://shazmoghaddam.github.io/bezel/site/) · [npm](https://www.npmjs.com/package/bezel-tiles) · [How I built it](https://dev.to/shazmoghaddam/apple-took-a-bite-out-of-theirs-so-i-made-the-whole-apple-bezel-open-source-clock-calendar-and-3o72)
 
 `JavaScript` `Web Components` `SVG` `Container Queries`
 
@@ -112,6 +126,10 @@ The same sixteen charts are a Python package: `pip install bezel-charts`, then o
 
 ## Data projects and community
 
+**[World in Charts](https://github.com/ShazMoghaddam/world-in-charts):** 23 researched top-10 lists of the world's records, from the oldest trees, longest rivers and deepest lakes to volcanoes, ocean trenches, the tallest buildings and the longest bridges, each drawn with a Bezel Charts chart. Every figure has a source, every ranking says exactly how it was measured, and every entry is marked by how sure we can be about it, so disputed records like the Nile and the Amazon say so. It comes with a three-minute film made with Bezel Film, and its data also feeds new questions in Hunchy.
+
+`Python` `pandas` `Bezel Charts` `GitHub Actions`
+
 **[Energy & the Economy](https://github.com/ShazMoghaddam/europe-energy-economy):** a free data challenge about Europe's energy since 2010: what it costs, where it comes from, who pays and how fast it's changing, through Russia's invasion of Ukraine in 2022 and war in the Gulf in 2026. Its State of Europe's Energy report of eleven findings and 25 charts redraws itself: every week a GitHub Actions job downloads the latest Eurostat, FRED and Our World in Data figures, tests them, and opens a pull request when anything changes. At launch it showed Russia's share of the EU's imported gas falling from 41% to 11%, gas at 11.8 times its normal price in August 2022, and wind now making more of the EU's electricity than gas. Every chart is drawn with Bezel Charts. January 2027: two shocks.
 
 `Python` `pandas` `Bezel Charts` `GitHub Actions` `pytest` `Eurostat` `FRED` `Our World in Data`
@@ -134,6 +152,7 @@ The same sixteen charts are a Python package: `pip install bezel-charts`, then o
 
 **Technical, on [DEV](https://dev.to/shazmoghaddam)**
 
+- [I built Bezel Film: your coding agent can now make narrated films in code](https://dev.to/shazmoghaddam/i-built-bezel-film-your-coding-agent-can-now-make-narrated-films-in-code-1hc)
 - [Charts that look finished the moment you add them: Bezel Charts](https://dev.to/shazmoghaddam/charts-that-look-finished-the-moment-you-add-them-54jd)
 - [Apple took a bite out of theirs, so I made the whole apple: Bezel, open-source clock, calendar and weather web components](https://dev.to/shazmoghaddam/apple-took-a-bite-out-of-theirs-so-i-made-the-whole-apple-bezel-open-source-clock-calendar-and-3o72)
 - [How I built morphing dot animations with plain canvas, no libraries (5 KB)](https://dev.to/shazmoghaddam/how-i-built-morphing-dot-animations-with-plain-canvas-no-libraries-5-kb-127h)
@@ -154,7 +173,7 @@ Reflections on becoming, connection, and the things that stay with you.
 
 ## What I work with
 
-`Python` `pandas` `NumPy` `Matplotlib` `Jupyter` `scikit-learn` `spaCy` `SQL` `PostgreSQL` `SQLite` `SQLAlchemy` `Alembic` `FastAPI` `Flask` `Plotly Dash` `Next.js` `Streamlit` `Bezel Charts` `Pydantic` `JavaScript` `TypeScript` `React` `Kotlin` `Flutter` `Docker` `Git` `pytest` `GitHub Actions` `Playwright` `Claude API` `Google Cloud Run` `Vercel` `Render` `Railway`
+`Python` `pandas` `NumPy` `Matplotlib` `Jupyter` `scikit-learn` `Monte Carlo simulation` `spaCy` `SQL` `PostgreSQL` `SQLite` `SQLAlchemy` `Alembic` `FastAPI` `Flask` `Plotly Dash` `Next.js` `Streamlit` `Bezel Charts` `Pydantic` `JavaScript` `TypeScript` `Node.js` `React` `Kotlin` `Flutter` `Docker` `ffmpeg` `Git` `pytest` `GitHub Actions` `Playwright` `Claude API` `Google Cloud Run` `Vercel` `Render` `Railway`
 
 ---
 
@@ -180,7 +199,7 @@ Seven apps published on Google Play, all free:
 
 A set of small developer tools, each with a live demo: [Regex Decoder](https://shazmoghaddam.github.io/regex-decoder/), [Cron Decoder](https://shazmoghaddam.github.io/cron-decoder/), [Python Exceptions](https://shazmoghaddam.github.io/python-exceptions/), [HTTP Status Codes](https://shazmoghaddam.github.io/http-status-codes/), [HTTP Headers](https://shazmoghaddam.github.io/http-headers/) and [Tech Acronyms](https://shazmoghaddam.github.io/tech-acronyms/).
 
-I also design and sell digital products, including generative artwork like KNOK Matrix and Typography Digits, on [Gumroad](https://shazmogh.gumroad.com/), Envato and Lemon Squeezy: 26 digital products and 50+ projects in all. Everything is on [my website](https://shazmoghaddam.github.io).
+I also design and sell digital products, including generative artwork like KNOK Matrix and Typography Digits, on [Gumroad](https://shazmogh.gumroad.com/), Envato and Lemon Squeezy: 29 digital products and 60+ projects in all. Everything is on [my website](https://shazmoghaddam.github.io).
 
 ---
 
