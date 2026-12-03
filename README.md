@@ -197,7 +197,7 @@ Seven apps published on Google Play, all free:
 
 ## Also built
 
-A set of small developer tools, each with a live demo: [Regex Decoder](https://shazmoghaddam.github.io/regex-decoder/), [Cron Decoder](https://shazmoghaddam.github.io/cron-decoder/), [Python Exceptions](https://shazmoghaddam.github.io/python-exceptions/), [HTTP Status Codes](https://shazmoghaddam.github.io/http-status-codes/), [HTTP Headers](https://shazmoghaddam.github.io/http-headers/) and [Tech Acronyms](https://shazmoghaddam.github.io/tech-acronyms/).
+A developer field kit with a live site: [dev, decoded.](https://shazmoghaddam.github.io/dev-decoded/) brings plain-English guides to tech acronyms, HTTP status codes and headers and Python errors together with cron and regex explainers and ten printable cheat sheets ([source](https://github.com/ShazMoghaddam/dev-decoded)).
 
 I also design and sell digital products, including generative artwork like KNOK Matrix and Typography Digits, on [Gumroad](https://shazmogh.gumroad.com/), Envato and Lemon Squeezy: 29 digital products and 60+ projects in all. Everything is on [my website](https://shazmoghaddam.github.io).
 
