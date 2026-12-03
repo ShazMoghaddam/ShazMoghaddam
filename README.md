@@ -102,6 +102,10 @@ The same eighteen charts are a Python package: `pip install bezel-charts`, then 
 
 `JavaScript` `HTML` `CSS` `Service Worker` `Python` `pytest` `GitHub Actions`
 
+**[Website Blueprint](https://github.com/ShazMoghaddam/website-blueprint):** a living blueprint for building modern websites for any business, big or small. Eleven chapters cover what visitors see and use, the owner dashboard behind it, modern features for 2026, when a platform like Shopify wins and when a custom build does, UK essentials, the journey from first call to launch, care and maintenance, how to pitch it, and a plain-English glossary of the terms developers and clients use. Three example businesses, a dog care company, a yoga studio and a primary school, run through every chapter, with phone screens in calm, vibrant and experimental styles. Every figure behind its 20 charts has a source, a link and the date it was last checked, and the tests stop an estimate passing as a fact. Built with my own open-source tools: Bezel Charts, Bezel, Orbs and KNOK. [Read it online](https://shazmoghaddam.github.io/website-blueprint/)
+
+`Python` `Markdown` `Bezel Charts` `SVG` `pytest` `GitHub Actions`
+
 **[Bezel](https://github.com/ShazMoghaddam/bezel):** open-source clock, calendar and weather tiles, inspired by Apple's StandBy widgets. [![npm](https://img.shields.io/npm/v/bezel-tiles?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-tiles) Five zero-dependency web components drawn in vectors, so they look the same at 120 px or across a 4K screen, with a Studio to design a tile and share it as a link, automatic dark mode, live weather from Open-Meteo and `.ics` calendar feeds, plus a dual time zone clock with a metal frame and six watch faces, from scrambled numbers to a collage of words. `npm i bezel-tiles`, about 25 KB gzipped. [Live Studio](https://shazmoghaddam.github.io/bezel/site/) · [npm](https://www.npmjs.com/package/bezel-tiles) · [How I built it](https://dev.to/shazmoghaddam/apple-took-a-bite-out-of-theirs-so-i-made-the-whole-apple-bezel-open-source-clock-calendar-and-3o72)
 
 `JavaScript` `Web Components` `SVG` `Container Queries`
