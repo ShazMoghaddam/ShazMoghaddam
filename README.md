@@ -2,153 +2,201 @@
 
 # Hi, I'm Shaz
 
-Python Developer · Data Scientist · AI & ML, based in London. I build data platforms that take messy, real-world input and turn it into something deployed, tested and usable: LLM-powered document extraction, ML anomaly detection, and analytics dashboards on FastAPI and Plotly Dash.
+Python Developer · Data Scientist · AI & ML, based in London. I build data platforms that take messy, real-world input and turn it into something deployed, tested and usable: LLM-powered document extraction, ML anomaly detection, climate risk mapping and analytics dashboards on FastAPI, Plotly Dash and Next.js.
 
-Trained through Imperial College London's Data Science Bootcamp (96% average). I also publish open-source tools, including [Bezel Film](https://github.com/ShazMoghaddam/bezel-film), which lets any coding agent make short narrated films in code, and [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), a charting library for the web and Python, with four packages on npm and one on PyPI. Recent data work includes [Wall Street in Charts](https://github.com/ShazMoghaddam/wall-street-in-charts), six Wall Street giants from their SEC filings with Monte Carlo scenarios to 2035. Looking for ML/AI engineering and data roles in London, remote or internationally.
+Trained through Imperial College London's Data Science Bootcamp (96% average). Alongside my commercial work under [Moghaddam Labs](https://github.com/Moghaddam-Labs), I publish open-source tools on npm and PyPI, learning apps for children, and data reports where every figure is worked out in code and checked by tests.
 
-[Portfolio](https://shazmoghaddam.github.io) · [LinkedIn](https://www.linkedin.com/in/shazmoghaddam/) · [DEV](https://dev.to/shazmoghaddam) · [Medium](https://medium.com/@shaz.moghaddam) · [Reddit](https://www.reddit.com/user/Aggravating_Pie2373/) · shaz.moghaddam@gmail.com
+[![Portfolio](https://img.shields.io/badge/Portfolio-shazmoghaddam.github.io-111827?style=flat-square)](https://shazmoghaddam.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shazmoghaddam-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shazmoghaddam/)
+[![DEV](https://img.shields.io/badge/DEV-shazmoghaddam-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/shazmoghaddam)
+[![Medium](https://img.shields.io/badge/Medium-essays-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@shaz.moghaddam)
+[![Reddit](https://img.shields.io/badge/Reddit-u%2FAggravating__Pie2373-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/user/Aggravating_Pie2373/)
+[![Email](https://img.shields.io/badge/Email-shaz.moghaddam%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shaz.moghaddam@gmail.com)
+
+**At a glance:** 60+ projects · 7 apps on Google Play · 5 open-source packages on npm and PyPI · 25+ digital products
+
+---
+
+## Contents
+
+[Featured projects](#featured-projects) · [Open source](#open-source) · [Android apps](#android-apps) · [Data projects](#data-projects-and-community) · [Writing](#writing) · [What I work with](#what-i-work-with)
 
 ---
 
 ## Featured projects
 
-My commercial products, LedgerLet, PerilMap, VoltEdge, VoltScope, ClinIQ and SalaryAxis, are published under [Moghaddam Labs](https://github.com/Moghaddam-Labs).
+LedgerLet, PerilMap, VoltEdge and VoltScope are commercial products published under [Moghaddam Labs](https://github.com/Moghaddam-Labs).
 
-### [LedgerLet](https://ledgerlet.onrender.com): Making Tax Digital for UK landlords
+### [LedgerLet](https://ledgerlet.onrender.com) · Making Tax Digital for UK landlords
 
-Making Tax Digital for Income Tax means many UK landlords now have to keep digital records and send HMRC an update every quarter. LedgerLet keeps their property records and files those cumulative quarterly updates straight to HMRC. Landlords add income and expenses by hand or import a bank statement CSV through a two-step preview that blocks duplicate rows. Every figure is stored as integer pence and mapped to HMRC's property headings, with joint ownership shares and mortgage interest handled the way HMRC requires.
+Making Tax Digital for Income Tax means many UK landlords now have to keep digital records and send HMRC an update every quarter. LedgerLet keeps their property records and files those quarterly updates straight to HMRC. Landlords add income and expenses by hand or import a bank statement CSV through a two-step preview that blocks duplicate rows. Every figure is stored as integer pence and mapped to HMRC's property headings, with joint ownership shares and mortgage interest handled the way HMRC requires.
 
-It connects to HMRC over OAuth with encrypted tokens, sends validated fraud prevention headers, checks obligations and deadlines, and keeps an append-only audit trail of every submission. It's a modular monolith with a React and TypeScript frontend whose types are generated from the API, and a CI gate of 600+ automated tests, including browser tests with accessibility checks at phone, tablet and laptop sizes. I also open-sourced its UX documentation approach as [ux-boards](https://github.com/ShazMoghaddam/ux-boards).
+It connects to HMRC over OAuth with encrypted tokens, sends validated fraud prevention headers, checks obligations and deadlines, and keeps an append-only audit trail of every submission. A React and TypeScript frontend gets its types generated from the API, and a CI gate of 600+ tests includes browser tests with accessibility checks at phone, tablet and laptop sizes. Its UX documentation approach is open source as [ux-boards](https://github.com/ShazMoghaddam/ux-boards).
 
-600+ tests · Auth0 sign-in (UK region) · [Live demo](https://ledgerlet.onrender.com), running end to end on HMRC's sandbox
+**600+ tests** · Auth0 sign-in (UK region) · [Live demo](https://ledgerlet.onrender.com), running end to end on HMRC's sandbox
 
 `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `React` `TypeScript` `Vite` `Auth0` `HMRC MTD API` `Playwright` `GitHub Actions` `Docker`
 
-### [PerilMap](https://perilmap.vercel.app): climate risk around a home, before the insurance quote
+### [PerilMap](https://perilmap.vercel.app) · climate risk around a home, before the insurance quote
 
-Find a postcode, mark a home on the map and see how exposed the area is to flooding from rivers and sea and from surface water, with risk bands, the distance to each flood zone and plain-English explanations. It also covers subsidence and summer heat across London, and says plainly what it doesn't cover, so a gap in the data can never look like a low risk.
+Find a postcode, mark a home on the map and see how exposed the area is to flooding from rivers, sea and surface water, with risk bands, the distance to each flood zone and plain-English explanations. It also covers subsidence and summer heat across London, and says plainly what it doesn't cover, so a gap in the data can never look like a low risk.
 
-The core knows nothing about any real place: each region and peril is a plug-in that must say what its result means, how sure it is, what to do next and where the data came from. It runs on Environment Agency flood data, with a FastAPI service on Google Cloud Run in London and a Next.js site on Vercel. Privacy is designed in: no cookies or tracking, locations never appear in web addresses or logs, and postcode lookups are proxied so the lookup service never sees who's searching. The site follows WCAG 2.2 AA, and every flood level has a name and a pattern as well as a colour.
+The core knows nothing about any real place: each region and peril is a plug-in that must say what its result means, how sure it is, what to do next and where the data came from. It runs on Environment Agency flood data, with a FastAPI service on Google Cloud Run in London and a Next.js site on Vercel. No cookies or tracking, locations never appear in web addresses or logs, and postcode lookups are proxied so the lookup service never sees who's searching. The site follows WCAG 2.2 AA, and every flood level has a name and a pattern as well as a colour.
 
-300+ tests · [Live site](https://perilmap.vercel.app) · charts drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)
+**300+ tests** · [Live site](https://perilmap.vercel.app) · charts drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)
 
 `Python` `FastAPI` `NumPy` `rasterio` `Next.js` `React` `TypeScript` `MapLibre` `Bezel Charts` `Google Cloud Run` `Vercel` `Playwright` `GitHub Actions`
 
-### [Wall Street in Charts](https://shazmoghaddam.github.io/wall-street-in-charts/): six Wall Street giants, from SEC filings to 2035
+### [Wall Street in Charts](https://shazmoghaddam.github.io/wall-street-in-charts/) · six Wall Street giants, from SEC filings to 2035
 
-JPMorgan Chase, Goldman Sachs, Morgan Stanley, BlackRock, Vanguard and State Street, told through their SEC filings from 2015 to 2025. One pipeline pulls company results, segment figures, earnings releases and 13F holdings from the SEC, plus rates and market levels from FRED, and builds a one-page report of nine findings and 43 charts in light and dark. JPMorgan's revenue nearly doubled to $182.4bn, BlackRock's assets tripled to $14.0 trillion, and the Big Three now hold 18.6% of all US public company shares, up from 14.9%.
+JPMorgan Chase, Goldman Sachs, Morgan Stanley, BlackRock, Vanguard and State Street, told through their SEC filings from 2015 to 2025. One pipeline pulls company results, segment figures, earnings releases and 13F holdings from the SEC, plus rates and market levels from FRED, and builds a one-page report of nine findings and 40+ charts in light and dark. JPMorgan's revenue nearly doubled to $182.4bn, BlackRock's assets tripled to $14.0 trillion, and the Big Three now hold 18.6% of all US public company shares, up from 14.9%.
 
 Forecasts to 2030 and 2035 come from simple driver models and 10,000 Monte Carlo runs with a fixed seed, shown as fan charts of bad, middling and good scenarios. In a backtest trained to 2020, what actually happened in 2021 to 2025 fell inside the range 78% of the time. Every figure and sentence is worked out in code, and the tests fail if a data refresh makes a sentence untrue. Not financial advice.
 
-9 findings · 43 charts · [Live report](https://shazmoghaddam.github.io/wall-street-in-charts/) · charts drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)
+**9 findings · 40+ charts** · [Read the report](https://shazmoghaddam.github.io/wall-street-in-charts/) · charts drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)
 
 `Python` `pandas` `SEC EDGAR` `FRED` `Monte Carlo` `Bezel Charts` `pytest` `GitHub Actions`
 
-### [VoltEdge](https://github.com/Moghaddam-Labs/voltedge): energy intelligence platform
+### [Mathling](https://github.com/ShazMoghaddam/mathling) · maths practice for Key Stage 2 that explains every mistake
+
+A free web app covering the whole Key Stage 2 maths curriculum, Years 3 to 6, built to follow the National Curriculum in England: 210+ skills across place value, the four operations, fractions, decimals and percentages, measurement, shape and angles, statistics, ratio and algebra, and problem solving, plus a Times tables screen. When an answer isn't right, Mathling explains the mistake the child actually made ("you counted each step as 10"), gives a hint and another go, then walks through the method. Right answers get a short line on why, so a lucky guess still teaches something.
+
+Every skill quotes its programme of study statement word for word, and the DfE's ready-to-progress criteria come up more often in practice. On every pull request the tests generate 3,000+ questions per skill and work each answer out again a second, separate way. Up to 40 players on one device for a classroom, a grown-up corner for parents and teachers, WCAG AA contrast checked by the tests, works offline, and nothing leaves the device. The README explains each design decision and why.
+
+**210+ skills · v1.0.0** · [Open Mathling](https://shazmoghaddam.github.io/mathling/) · charts drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)
+
+`JavaScript` `HTML` `CSS` `Service Worker` `Bezel Charts` `Node.js` `GitHub Actions`
+
+### [Hunchy](https://github.com/ShazMoghaddam/hunchy) · a free quiz for any get-together
+
+2,300+ questions in 18 subjects, and every answer shows a short fact and its source: country and science facts are only used where two independent datasets agree, maths is worked out by code, and anything that can change says when it was last checked. Higher or lower, yes or no, or pick one, with a daily ten that's the same for everyone, three lives, and Hunch-off for up to six players on one phone, plus original jokes between rounds. It works offline as an installable web app and updates itself, with dark and light looks, keyboard play and screen reader support, and no accounts or tracking. Automated tests check every question, answer and joke on each pull request.
+
+**2,300+ questions** · [Play it](https://shazmoghaddam.github.io/hunchy/) · sibling app to Mathling
+
+`JavaScript` `HTML` `CSS` `Service Worker` `Python` `pytest` `GitHub Actions`
+
+### [VoltEdge](https://github.com/Moghaddam-Labs/voltedge) · energy intelligence platform
 
 Multi-site energy monitoring with per-site isolation forest anomaly detection, causal root-cause analysis using the PC algorithm, Scope 2 emissions reporting, and a Claude assistant that answers questions like "what caused the spike at the London factory last Thursday?" Runs on 90 days of simulated data across four site types.
 
-911 tests · JWT auth with role-based access · [Live demo](https://voltedge-1k6q.onrender.com) (free tier, give it up to a minute to wake up)
+**900+ tests** · JWT auth with role-based access · [Live demo](https://voltedge-1k6q.onrender.com) (free tier, give it up to a minute to wake up)
 
 `Python` `FastAPI` `Plotly Dash` `scikit-learn` `NetworkX` `Claude API` `Docker`
 
-### [VoltScope](https://github.com/Moghaddam-Labs/voltscope): LLM extraction and validation for UK energy bills
+### [VoltScope](https://github.com/Moghaddam-Labs/voltscope) · LLM extraction and validation for UK energy bills
 
-Commercial energy bills arrive as PDFs and phone photos in every layout you can imagine. VoltScope sends each one to Claude for schema-constrained extraction into a fixed Pydantic model, then runs deterministic checks the LLM shouldn't be trusted with: MPAN digit counts, subtotal and VAT reconciliation, duplicate charges, estimated reads and contract renewal windows.
+Commercial energy bills arrive as PDFs and phone photos in every layout you can imagine. VoltScope sends each one to Claude for schema-constrained extraction into a fixed Pydantic model, then runs deterministic checks the LLM shouldn't be trusted with: MPAN digit counts, subtotal and VAT reconciliation, duplicate charges, estimated reads and contract renewal windows. The design principle is simple: the LLM does the reading, plain Python does the checking.
 
-The design principle is simple: the LLM does the reading, plain Python does the checking. 50 golden-file tests on real anonymised supplier bills keep the extraction honest.
+**50+ golden-file tests** on real anonymised supplier bills keep the extraction honest.
 
 `Python` `FastAPI` `Claude API` `Pydantic` `SQLite` `Docker`
-
-### [ClinIQ](https://github.com/Moghaddam-Labs/cliniq): clinical trial site performance
-
-Tracks enrolment velocity, site risk scores and protocol deviations for mid-sized CROs, with an AI insights layer on top. Built in five phases with 496 tests.
-
-`Python` `FastAPI` `Plotly Dash` `SQLAlchemy` `scikit-learn` `spaCy` `Claude API`
-
-### [SalaryAxis](https://github.com/Moghaddam-Labs/salaryaxis): UK salary benchmarks from ONS data
-
-Takes ONS Annual Survey of Hours and Earnings data, adjusts it for CPI inflation, and serves salary benchmarks by region and occupation through a REST API and React dashboard, including gender pay gap trends over time.
-
-`Python` `Flask` `pandas` `SciPy` `React` `Docker`
-
-### [CVLens](https://github.com/ShazMoghaddam/CVLens): NLP CV analyser
-
-Parses PDF and Word CVs, detects sections, extracts skills with spaCy and generates readable quality feedback.
-
-`Python` `spaCy` `PyMuPDF` `python-docx`
-
-### [Lending Club](https://github.com/ShazMoghaddam/Lending_Club_Loan_Project): loan default prediction
-
-Logistic regression model predicting loan default risk on Lending Club data. With balanced class weights it catches 59% of defaults across 451,786 held-out loans, at 21% precision, so it works as a first-pass risk flag rather than an approval decision.
-
-`Python` `pandas` `scikit-learn`
 
 ---
 
 ## Open source
 
-**[Bezel Film](https://github.com/ShazMoghaddam/bezel-film):** your coding agent can now make narrated films in code. [![npm](https://img.shields.io/npm/v/bezel-film?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-film) Describe a film to any coding agent, such as Claude Code, Cursor or Codex, and it writes each scene in code; Bezel Film adds a natural voiceover, captions, charts, music and sound effects, and renders it. 21 styles, from whiteboard and chalkboard to pop-up book, manga, origami and neon, plus timelines, roadmaps and world maps, with Bezel Charts built in. One command makes every version for TikTok, Reels, Shorts, LinkedIn, X and YouTube, each with its own cover image. Point it at a repo or README and it drafts a film about the project. Everything runs on your own computer after a one-time setup, with no accounts or API keys, and its own promo film was made with it. `npx bezel-film init` · [npm](https://www.npmjs.com/package/bezel-film) · [How I built it](https://dev.to/shazmoghaddam/i-built-bezel-film-your-coding-agent-can-now-make-narrated-films-in-code-1hc)
+Free, MIT-licensed tools I build and maintain. I use them in my own projects first, which is how most of their best features started.
+
+### [Bezel Film](https://github.com/ShazMoghaddam/bezel-film) · your coding agent can now make narrated films in code
+
+[![npm](https://img.shields.io/npm/v/bezel-film?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-film)
+
+Describe a film to any coding agent, such as Claude Code, Cursor or Codex, and it writes each scene in code; Bezel Film adds a natural voiceover, captions, charts, music and sound effects, and renders it. 20+ styles, from whiteboard and chalkboard to pop-up book, manga, origami and neon, plus timelines, roadmaps and world maps, with Bezel Charts built in. One command makes every version for TikTok, Reels, Shorts, LinkedIn, X and YouTube, each with its own cover image. Point it at a repo or README and it drafts a film about the project. Everything runs on your own computer after a one-time setup, with no accounts or API keys, and its own promo film was made with it.
+
+`npx bezel-film init` · [npm](https://www.npmjs.com/package/bezel-film) · [How I built it](https://dev.to/shazmoghaddam/i-built-bezel-film-your-coding-agent-can-now-make-narrated-films-in-code-1hc)
 
 `Node.js` `TypeScript` `Playwright` `ffmpeg` `Kokoro TTS` `Bezel Charts` `npm`
 
-**[Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts):** charts that look finished the moment you add them. [![npm](https://img.shields.io/npm/v/bezel-charts?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-charts) [![PyPI](https://img.shields.io/pypi/v/bezel-charts?label=PyPI&color=16A884)](https://pypi.org/project/bezel-charts/) Eighteen chart tiles drawn in pure SVG, each one HTML tag: sparklines, lines with real date axes and log scales, fan charts with shaded forecast ranges, areas, bars, bars and a line on two axes, waterfalls, histograms, box plots, a scatter plot with a trend line and Pearson's r, a treemap, a matrix, rings, donuts, gauges, progress bars, bullet charts and an activity heatmap. Build a chart in the Studio from a CSV, Excel or JSON file, paste one line into any site, or export it as a static SVG for a README or slide. Data can be set straight from JavaScript, and clicks on any bar, point or slice fire events, from the mouse or the keyboard. Light and dark themes, any locale, accessible to screen readers, about 35 kB gzipped for all eighteen, with no dependencies.
+### [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts) · charts that look finished the moment you add them
 
-The same eighteen charts are a Python package: `pip install bezel-charts`, then one line draws a chart straight from a pandas DataFrame, in a notebook or saved as an SVG. The Python output is tested byte for byte against the browser version in CI, npm and PyPI always ship the same version, and releases publish themselves from a Git tag with npm provenance. A shared workflow redraws the charts in the 14 repos that use it whenever it updates. [Live Studio](https://shazmoghaddam.github.io/bezel-charts/site/) · [npm](https://www.npmjs.com/package/bezel-charts) · [PyPI](https://pypi.org/project/bezel-charts/) · [How I built it](https://dev.to/shazmoghaddam/charts-that-look-finished-the-moment-you-add-them-54jd)
+[![npm](https://img.shields.io/npm/v/bezel-charts?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-charts) [![PyPI](https://img.shields.io/pypi/v/bezel-charts?label=PyPI&color=16A884)](https://pypi.org/project/bezel-charts/)
+
+20+ chart types drawn in pure SVG, each one HTML tag: sparklines, lines with real date axes and log scales, fan charts with shaded forecast ranges, bars, waterfalls, histograms, box plots, scatter plots with a trend line and Pearson's r, treemaps, donuts, gauges, bullet charts, activity heatmaps and more. Build a chart in the Studio from a CSV, Excel or JSON file, paste one line into any site, or export it as a static SVG for a README or slide. Light and dark themes, any locale, accessible to screen readers and keyboard users, with no dependencies.
+
+The same charts are a Python package: `pip install bezel-charts`, then one line draws a chart straight from a pandas DataFrame. The Python output is tested byte for byte against the browser version in CI, npm and PyPI always ship the same version, and releases publish themselves from a Git tag with npm provenance. A shared workflow redraws the charts in the 10+ repos that use it whenever it updates.
+
+[Live Studio](https://shazmoghaddam.github.io/bezel-charts/site/) · [npm](https://www.npmjs.com/package/bezel-charts) · [PyPI](https://pypi.org/project/bezel-charts/) · [How I built it](https://dev.to/shazmoghaddam/charts-that-look-finished-the-moment-you-add-them-54jd)
 
 `JavaScript` `Web Components` `SVG` `Python` `pandas` `npm` `PyPI`
 
-**[Hunchy](https://github.com/ShazMoghaddam/hunchy):** a free quiz for any get-together. 2,300+ questions in 18 subjects, and every answer shows a short fact and its source: country and science facts are only used where two independent datasets agree, maths is worked out by code, and anything that can change says when it was last checked. Higher or lower, yes or no, or pick one, with a daily ten that's the same for everyone, three lives, and Hunch-off for up to six players on one phone, plus 200 original jokes between rounds. It works offline as an installable web app and updates itself, with dark and light looks, keyboard play and screen reader support, and no accounts or tracking. Automated tests check every question, answer and joke on each pull request. [Play it](https://shazmoghaddam.github.io/hunchy/)
+### [Orbs](https://github.com/ShazMoghaddam/orbs) · morphing dot animations for the web
 
-`JavaScript` `HTML` `CSS` `Service Worker` `Python` `pytest` `GitHub Actions`
+[![npm](https://img.shields.io/npm/v/@shazmoghaddam/orbs?label=npm&color=CB3837)](https://www.npmjs.com/package/@shazmoghaddam/orbs)
 
-**[Website Blueprint](https://github.com/ShazMoghaddam/website-blueprint):** a living blueprint for building modern websites for any business, big or small. Eleven chapters cover what visitors see and use, the owner dashboard behind it, modern features for 2026, when a platform like Shopify wins and when a custom build does, UK essentials, the journey from first call to launch, care and maintenance, how to pitch it, and a plain-English glossary of the terms developers and clients use. Three example businesses, a dog care company, a yoga studio and a primary school, run through every chapter, with phone screens in calm, vibrant and experimental styles. Every figure behind its 20 charts has a source, a link and the date it was last checked, and the tests stop an estimate passing as a fact. Built with my own open-source tools: Bezel Charts, Bezel, Orbs and KNOK. [Read it online](https://shazmoghaddam.github.io/website-blueprint/)
+20+ shapes, from a Fibonacci sphere to a vortex, an iris and a figure of eight, and any shape morphs into any other. Draw them as dots or glowing lines, make them dance to music or a microphone, and drive them with named states such as thinking, success and error for loaders and AI assistants. Design an orb in the Studio and export it as MP4, GIF or PNG, or open it full screen as a desk display. One file, about 11 KB gzipped, with TypeScript types, React and Vue examples, and support for reduced motion and keyboard use.
 
-`Python` `Markdown` `Bezel Charts` `SVG` `pytest` `GitHub Actions`
-
-**[Bezel](https://github.com/ShazMoghaddam/bezel):** open-source clock, calendar and weather tiles, inspired by Apple's StandBy widgets. [![npm](https://img.shields.io/npm/v/bezel-tiles?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-tiles) Five zero-dependency web components drawn in vectors, so they look the same at 120 px or across a 4K screen, with a Studio to design a tile and share it as a link, automatic dark mode, live weather from Open-Meteo and `.ics` calendar feeds, plus a dual time zone clock with a metal frame and six watch faces, from scrambled numbers to a collage of words. `npm i bezel-tiles`, about 25 KB gzipped. [Live Studio](https://shazmoghaddam.github.io/bezel/site/) · [npm](https://www.npmjs.com/package/bezel-tiles) · [How I built it](https://dev.to/shazmoghaddam/apple-took-a-bite-out-of-theirs-so-i-made-the-whole-apple-bezel-open-source-clock-calendar-and-3o72)
-
-`JavaScript` `Web Components` `SVG` `Container Queries`
-
-**[World Map](https://github.com/ShazMoghaddam/world-map):** an interactive choropleth map of 172 countries across seven data layers, including GDP per capita, HDI, CO₂ per capita, life expectancy and internet use. Filter by region or political group (EU, G20, NATO, BRICS+), import your own CSV or JSON, share a view as a link or embed it with a JavaScript API. One HTML file, no dependencies, full keyboard navigation and dark mode. [Live demo](https://shazmoghaddam.github.io/world-map)
-
-`JavaScript` `SVG` `HTML5`
-
-**[ux-boards](https://github.com/ShazMoghaddam/ux-boards):** turn one YAML file into UX documentation boards (information architecture, navigation by screen size, wireframes and a visual system with WCAG contrast checks), exported as HTML, PDF and PNG. [Live examples](https://shazmoghaddam.github.io/ux-boards/)
-
-`Python` `Jinja2` `Playwright` `GitHub Actions`
-
-**[Orbs](https://github.com/ShazMoghaddam/orbs):** morphing dot animations for the web. [![npm](https://img.shields.io/npm/v/@shazmoghaddam/orbs?label=npm&color=CB3837)](https://www.npmjs.com/package/@shazmoghaddam/orbs) Twenty shapes, from a Fibonacci sphere to a vortex, an iris and a figure of eight, and any shape morphs into any other. Draw them as dots or as glowing lines, make them dance to music or a microphone, and drive them with named states such as thinking, success and error for loaders and AI assistants. Design an orb in the Studio and export it as MP4, GIF or PNG, or open it full screen as a desk display. `npm i @shazmoghaddam/orbs`, with TypeScript types and React and Vue examples. One file, about 11 KB gzipped, no dependencies, with support for reduced motion and keyboard use. [Live Studio](https://shazmoghaddam.github.io/orbs/) · [npm](https://www.npmjs.com/package/@shazmoghaddam/orbs) · [How I built it](https://dev.to/shazmoghaddam/how-i-built-morphing-dot-animations-with-plain-canvas-no-libraries-5-kb-127h)
+`npm i @shazmoghaddam/orbs` · [Live Studio](https://shazmoghaddam.github.io/orbs/) · [npm](https://www.npmjs.com/package/@shazmoghaddam/orbs) · [How I built it](https://dev.to/shazmoghaddam/how-i-built-morphing-dot-animations-with-plain-canvas-no-libraries-5-kb-127h)
 
 `JavaScript` `Canvas` `TypeScript` `Web Audio` `npm`
 
-**[Strata Symbol Kit](https://github.com/ShazMoghaddam/strata-symbols):** 183 layered-line symbols, letters and numbers for designers. Adjust the line count, angle and colour in the browser, then export clean SVG, PNG or a full sprite. [Live editor](https://shazmoghaddam.github.io/strata-symbols/)
+### [Bezel](https://github.com/ShazMoghaddam/bezel) · clock, calendar and weather tiles, inspired by Apple's StandBy widgets
 
-`JavaScript` `Python` `SVG`
+[![npm](https://img.shields.io/npm/v/bezel-tiles?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-tiles)
+
+Five zero-dependency web components drawn in vectors, so they look the same at 120 px or across a 4K screen. A Studio to design a tile and share it as a link, automatic dark mode, live weather from Open-Meteo and `.ics` calendar feeds, plus a dual time zone clock with a metal frame and six watch faces, from scrambled numbers to a collage of words. About 25 KB gzipped.
+
+`npm i bezel-tiles` · [Live Studio](https://shazmoghaddam.github.io/bezel/site/) · [npm](https://www.npmjs.com/package/bezel-tiles) · [How I built it](https://dev.to/shazmoghaddam/apple-took-a-bite-out-of-theirs-so-i-made-the-whole-apple-bezel-open-source-clock-calendar-and-3o72)
+
+`JavaScript` `Web Components` `SVG` `Container Queries`
+
+### More open source
+
+| Project | What it is | Try it |
+|---|---|---|
+| **[Split-Flap World Clock](https://github.com/ShazMoghaddam/split-flap-world-clock)** | An airport departure board for the time in up to ten of 290 cities. Real two-half flap animations, synthesised flap sounds, a tint that warms through the evening, and a screen that stays awake. One file, works offline. | [Open the clock](https://shazmoghaddam.github.io/split-flap-world-clock/clock/) |
+| **[Animated Weekdays](https://github.com/ShazMoghaddam/animated-weekdays-live-wallpaper)** | A live wallpaper of today's name in heavy letters that breathe. Seven languages including Persian, Japanese and Hebrew, five fonts, any colours. Works with Plash on Mac and Lively on Windows. | [Open the wallpaper](https://shazmoghaddam.github.io/animated-weekdays-live-wallpaper/wallpaper/) |
+| **[Animated Months](https://github.com/ShazMoghaddam/animated-months-live-wallpaper)** | The sibling wallpaper for the month's name, with the same breathing letters, languages and setup. | [Open the wallpaper](https://shazmoghaddam.github.io/animated-months-live-wallpaper/wallpaper/) |
+| **[Website Blueprint](https://github.com/ShazMoghaddam/website-blueprint)** | A living blueprint for building modern websites for any business: eleven chapters, three example businesses, 20 sourced charts, from the owner dashboard to pitching and launch. | [Read it online](https://shazmoghaddam.github.io/website-blueprint/) |
+| **[World Map](https://github.com/ShazMoghaddam/world-map)** | An interactive choropleth of 170+ countries across seven data layers, with region and group filters, CSV or JSON import, shareable views and an embed API. One HTML file. | [Live demo](https://shazmoghaddam.github.io/world-map) |
+| **[ux-boards](https://github.com/ShazMoghaddam/ux-boards)** | Turn one YAML file into UX documentation boards (information architecture, navigation, wireframes, visual system with WCAG contrast checks) as HTML, PDF and PNG. | [Live examples](https://shazmoghaddam.github.io/ux-boards/) |
+| **[Strata Symbol Kit](https://github.com/ShazMoghaddam/strata-symbols)** | 180+ layered-line symbols, letters and numbers. Adjust lines, angle and colour, then export SVG, PNG or a full sprite. | [Live editor](https://shazmoghaddam.github.io/strata-symbols/) |
+
+---
+
+## Android apps
+
+Seven apps on Google Play, all free with no ads. Here are my four favourites:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ShazMoghaddam/searchwars"><img src="https://raw.githubusercontent.com/ShazMoghaddam/searchwars/main/assets/readme/banner.png" alt="SearchWars" width="100%"></a>
+      <p><b><a href="https://github.com/ShazMoghaddam/searchwars">SearchWars</a></b><br>Which gets more Google searches? 3,000+ questions in 11 categories, a daily challenge, 2-player mode and a global leaderboard. Built in Flutter.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.searchwars.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="56"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ShazMoghaddam/world-builders"><img src="https://raw.githubusercontent.com/ShazMoghaddam/world-builders/main/assets/readme/banner.png" alt="World Builders" width="100%"></a>
+      <p><b><a href="https://github.com/ShazMoghaddam/world-builders">World Builders</a></b><br>A learning game where every right answer earns bricks to grow your town. 420 questions across maths, reading, science and life skills, plus Daily Bingo. Built in Flutter.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.shazmoghaddam.worldbuilders"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="56"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ShazMoghaddam/Math-Adventure"><img src="https://raw.githubusercontent.com/ShazMoghaddam/Math-Adventure/main/assets/readme/banner.png" alt="Math Adventure" width="100%"></a>
+      <p><b><a href="https://github.com/ShazMoghaddam/Math-Adventure">Math Adventure</a></b><br>Help Benny the bunny hop home through six worlds, from counting to division, with adaptive difficulty and review mode. Also <a href="https://shazmoghaddam.github.io/Math-Adventure/">plays in the browser</a>.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.shazmoghaddam.mathadventure"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="56"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ShazMoghaddam/bingo-maths"><img src="https://raw.githubusercontent.com/ShazMoghaddam/bingo-maths/main/assets/readme/banner.png" alt="Bingo Maths" width="100%"></a>
+      <p><b><a href="https://github.com/ShazMoghaddam/bingo-maths">Bingo Maths</a></b><br>Times tables bingo: questions read aloud, tap the answer, complete a line. Three difficulty levels, timed and 2-player modes. Also <a href="https://shazmoghaddam.github.io/bingo-maths/">plays in the browser</a>.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.ShazMoghaddam.bingomaths"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="56"></a>
+    </td>
+  </tr>
+</table>
+
+`Flutter` `Dart` `Kotlin` `JavaScript` `PWA` `Firebase` `Android`
 
 ---
 
 ## Data projects and community
 
-**[World in Charts](https://github.com/ShazMoghaddam/world-in-charts):** 23 researched top-10 lists of the world's records, from the oldest trees, longest rivers and deepest lakes to volcanoes, ocean trenches, the tallest buildings and the longest bridges, each drawn with a Bezel Charts chart. Every figure has a source, every ranking says exactly how it was measured, and every entry is marked by how sure we can be about it, so disputed records like the Nile and the Amazon say so. It comes with a three-minute film made with Bezel Film, and its data also feeds new questions in Hunchy.
-
-`Python` `pandas` `Bezel Charts` `GitHub Actions`
-
-**[Energy & the Economy](https://github.com/ShazMoghaddam/europe-energy-economy):** a free data challenge about Europe's energy since 2010: what it costs, where it comes from, who pays and how fast it's changing, through Russia's invasion of Ukraine in 2022 and war in the Gulf in 2026. Its State of Europe's Energy report of eleven findings and 25 charts redraws itself: every week a GitHub Actions job downloads the latest Eurostat, FRED and Our World in Data figures, tests them, and opens a pull request when anything changes. At launch it showed Russia's share of the EU's imported gas falling from 41% to 11%, gas at 11.8 times its normal price in August 2022, and wind now making more of the EU's electricity than gas. Every chart is drawn with Bezel Charts. January 2027: two shocks.
-
-`Python` `pandas` `Bezel Charts` `GitHub Actions` `pytest` `Eurostat` `FRED` `Our World in Data`
-
-**[Jobs & the Economy](https://github.com/ShazMoghaddam/uk-jobs-economy):** a free UK data challenge about jobs, unemployment and pay, and the bigger sibling of House Prices. Its State of UK Jobs report of eight findings redraws itself: every week a GitHub Actions job downloads 33 ONS series and HMRC payroll data, tests it, and opens a pull request with fresh charts after each ONS release. At launch it showed long-term sickness up 620,000 since Covid, youth unemployment at 15.6%, and survey and payroll data pointing in opposite directions. Every chart is drawn with Bezel Charts. December 2026: where did the workers go?
-
-`Python` `pandas` `Bezel Charts` `GitHub Actions` `pytest` `ONS` `HMRC`
-
-**[House Prices & the Economy](https://github.com/ShazMoghaddam/uk-house-prices-economy):** a free monthly UK data challenge on how house prices rise and fall with jobs, pay, interest rates and the cost of living. Each month brings one plain-English question, free government data and three levels from beginner to expert. Anyone can take part by opening a pull request. November 2026: booms and busts.
-
-`Python` `pandas` `matplotlib` `UK House Price Index` `ONS`
-
-**[Top 50 Universities 2027](https://github.com/ShazMoghaddam/top-universities-2027):** the world's top 50 universities from the THE World University Rankings 2027, with each one's location, score and what it's best known for. One Python script turns a CSV into a designed PDF carousel for LinkedIn and 1080×1350 slides for Instagram, and a check script confirms every figure in the PDF matches the data.
-
-`Python` `Playwright` `SVG` `GitHub Actions`
+| Project | What it is |
+|---|---|
+| **[World in Charts](https://github.com/ShazMoghaddam/world-in-charts)** | 20+ researched top-10 lists of the world's records, from the oldest trees and longest rivers to the tallest buildings, each with a source and a note on how sure we can be. Comes with a film made with Bezel Film, and feeds new questions into Hunchy. |
+| **[Energy & the Economy](https://github.com/ShazMoghaddam/europe-energy-economy)** | A free data challenge on Europe's energy since 2010. Its report redraws itself every week from Eurostat, FRED and Our World in Data, opening a pull request when anything changes. |
+| **[Jobs & the Economy](https://github.com/ShazMoghaddam/uk-jobs-economy)** | A free UK data challenge on jobs, unemployment and pay. A weekly job downloads 30+ ONS series and HMRC payroll data, tests it and redraws the report after each release. |
+| **[House Prices & the Economy](https://github.com/ShazMoghaddam/uk-house-prices-economy)** | A monthly UK data challenge on how house prices move with jobs, pay, interest rates and the cost of living, with beginner to expert levels. Anyone can take part with a pull request. |
+| **[Top 50 Universities 2027](https://github.com/ShazMoghaddam/top-universities-2027)** | The THE World University Rankings top 50 turned into a designed LinkedIn PDF carousel and Instagram slides by one Python script, with a check that every figure matches the data. |
 
 ---
 
@@ -161,9 +209,7 @@ The same eighteen charts are a Python package: `pip install bezel-charts`, then 
 - [Apple took a bite out of theirs, so I made the whole apple: Bezel, open-source clock, calendar and weather web components](https://dev.to/shazmoghaddam/apple-took-a-bite-out-of-theirs-so-i-made-the-whole-apple-bezel-open-source-clock-calendar-and-3o72)
 - [How I built morphing dot animations with plain canvas, no libraries (5 KB)](https://dev.to/shazmoghaddam/how-i-built-morphing-dot-animations-with-plain-canvas-no-libraries-5-kb-127h)
 
-**Personal essays, on [Medium](https://medium.com/@shaz.moghaddam)**
-
-Reflections on becoming, connection, and the things that stay with you.
+**Personal essays, on [Medium](https://medium.com/@shaz.moghaddam)**: reflections on becoming, connection, and the things that stay with you.
 
 - [Co-Evolving](https://medium.com/@shaz.moghaddam/co-evolving-5e9567d9bcfb): on AI, socialising, and the quiet search for connection
 - [The Weight of Enough](https://medium.com/@shaz.moghaddam/the-weight-of-enough-c338ef1df0e2): on consumption, pace, and what it means to have enough
@@ -177,25 +223,15 @@ Reflections on becoming, connection, and the things that stay with you.
 
 ## What I work with
 
-`Python` `pandas` `NumPy` `Matplotlib` `Jupyter` `scikit-learn` `Monte Carlo simulation` `spaCy` `SQL` `PostgreSQL` `SQLite` `SQLAlchemy` `Alembic` `FastAPI` `Flask` `Plotly Dash` `Next.js` `Streamlit` `Bezel Charts` `Pydantic` `JavaScript` `TypeScript` `Node.js` `React` `Kotlin` `Flutter` `Docker` `ffmpeg` `Git` `pytest` `GitHub Actions` `Playwright` `Claude API` `Google Cloud Run` `Vercel` `Render` `Railway`
-
----
-
-## Android apps
-
-Seven apps published on Google Play, all free:
-
-| App | What it does |
+| Area | Tools |
 |---|---|
-| [SearchWars](https://play.google.com/store/apps/details?id=com.searchwars.app) | Higher-or-lower game: which gets more Google searches? 3,187 questions across 11 categories. Built in Flutter |
-| [World Builders](https://play.google.com/store/apps/details?id=com.shazmoghaddam.worldbuilders) | Open sandbox for shaping and growing a world at your own pace |
-| [Math Adventure](https://play.google.com/store/apps/details?id=com.shazmoghaddam.mathadventure) | Story-led maths challenges for children aged 3 to 11 |
-| [Bingo Maths](https://play.google.com/store/apps/details?id=com.ShazMoghaddam.bingomaths) | Maths practice with bingo mechanics |
-| [Split Flap World Clock](https://play.google.com/store/apps/details?id=com.ShazMoghaddam.splitflapworldclock) | A split-flap departure board of live world clocks, 300+ cities |
-| [Animated Month Wallpaper](https://play.google.com/store/apps/details?id=com.ShazMoghaddam.animatedmonthwallpaper) | Minimal live wallpaper showing the month, with a live clock |
-| [Animated Weekday Wallpaper](https://play.google.com/store/apps/details?id=com.ShazMoghaddam.animatedweeklywallpaper) | Minimal live wallpaper showing the day of the week, with a live clock |
-
-`Kotlin` `Java` `Flutter` `Android`
+| **Data and ML** | `Python` `pandas` `NumPy` `Matplotlib` `Jupyter` `scikit-learn` `spaCy` `Monte Carlo simulation` `Bezel Charts` |
+| **AI** | `Claude API` `Pydantic` `LLM extraction and validation` |
+| **Back end** | `FastAPI` `Flask` `Plotly Dash` `Streamlit` `SQL` `PostgreSQL` `SQLite` `SQLAlchemy` `Alembic` |
+| **Front end** | `JavaScript` `TypeScript` `React` `Next.js` `Node.js` `Web Components` `SVG` `Canvas` |
+| **Mobile** | `Flutter` `Kotlin` `PWA` |
+| **Quality and delivery** | `pytest` `Playwright` `GitHub Actions` `Docker` `Git` `ffmpeg` |
+| **Hosting** | `Google Cloud Run` `Vercel` `Render` `Railway` `GitHub Pages` |
 
 ---
 
@@ -203,11 +239,11 @@ Seven apps published on Google Play, all free:
 
 A developer field kit with a live site: [dev, decoded.](https://shazmoghaddam.github.io/dev-decoded/) brings plain-English guides to tech acronyms, HTTP status codes and headers and Python errors together with cron and regex explainers and ten printable cheat sheets ([source](https://github.com/ShazMoghaddam/dev-decoded)).
 
-I also design and sell digital products, including generative artwork like KNOK Matrix and Typography Digits, on [Gumroad](https://shazmogh.gumroad.com/), Envato and Lemon Squeezy: 29 digital products and 60+ projects in all. Everything is on [my website](https://shazmoghaddam.github.io).
+I also design and sell digital products, including generative artwork like KNOK Matrix and Typography Digits, on [Gumroad](https://shazmogh.gumroad.com/), Envato and Lemon Squeezy. Everything is on [my website](https://shazmoghaddam.github.io).
 
 ---
 
-Open to full-time, contract and freelance work. If you're building something with data or LLMs, I'd like to hear about it.
+**Open to full-time, contract and freelance work, in London, remote or internationally.** If you're building something with data or LLMs, I'd like to hear about it.
 
 ---
 
