@@ -13,13 +13,15 @@ Trained through Imperial College London's Data Science Bootcamp (96% average). A
 [![Reddit](https://img.shields.io/badge/Reddit-u%2FAggravating__Pie2373-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/user/Aggravating_Pie2373/)
 [![Email](https://img.shields.io/badge/Email-shaz.moghaddam%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shaz.moghaddam@gmail.com)
 
-**At a glance:** 60+ projects · 7 apps on Google Play · 5 open-source packages on npm and PyPI · 25+ digital products
+**At a glance:** 70+ projects · 7 apps on Google Play · 5 open-source packages on npm and PyPI · 30+ digital products
+
+Have a look around. If something here helps with your own project, a star is always appreciated, and if you spot something I could do better, [please tell me](#get-involved).
 
 ---
 
 ## Contents
 
-[Featured projects](#featured-projects) · [Open source](#open-source) · [Android apps](#android-apps) · [Data projects](#data-projects-and-community) · [Writing](#writing) · [What I work with](#what-i-work-with)
+[Featured projects](#featured-projects) · [Open source](#open-source) · [Android apps](#android-apps) · [Data projects](#data-projects-and-community) · [Writing](#writing) · [What I work with](#what-i-work-with) · [Get involved](#get-involved)
 
 ---
 
@@ -57,6 +59,26 @@ Forecasts to 2030 and 2035 come from simple driver models and 10,000 Monte Carlo
 
 `Python` `pandas` `SEC EDGAR` `FRED` `Monte Carlo` `Bezel Charts` `pytest` `GitHub Actions`
 
+### [Global Aviation in Charts](https://shazmoghaddam.github.io/global-aviation-in-charts/) · thirty years of flying, and where it goes next
+
+Who flies, where, on which airlines, and what it costs the climate, told in ten chapters styled as an airport departures board. One pipeline brings together open data from the World Bank, Eurostat, the OECD, the SEC and national aviation authorities, plus hand-collected airport and airline figures where every row has a source. Flying per person more than doubled from 1995 to 2019. CO2 per passenger-km fell 47% over the same years, yet aviation's total CO2 still rose 81%.
+
+Scenarios to 2035 and 2045 are shown as ranges, not promises: about 8.4 billion passengers in 2035 in the central case. Each finding says what the data shows, what it doesn't and what's uncertain. Missing years stay missing, and the build stops if the text says something the data no longer supports.
+
+**10 chapters · 40+ charts** · [Read the report](https://shazmoghaddam.github.io/global-aviation-in-charts/) · [Code and one-minute film](https://github.com/ShazMoghaddam/global-aviation-in-charts) · charts drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts)
+
+`Python` `World Bank` `Eurostat` `OECD` `SEC EDGAR` `Forecasting` `Bezel Charts` `pytest` `GitHub Actions`
+
+### Three to play in your browser
+
+Free, no sign-up, and they work on any screen. Pick a picture to open one.
+
+<p align="center">
+  <a href="https://shazmoghaddam.github.io/mathling/"><img src="https://raw.githubusercontent.com/ShazMoghaddam/mathling/main/docs/social-preview.png" alt="Open Mathling: maths practice that explains every mistake" width="32%"></a>
+  <a href="https://shazmoghaddam.github.io/hunchy/"><img src="https://raw.githubusercontent.com/ShazMoghaddam/hunchy/main/assets/social-preview.png" alt="Play Hunchy: a free quiz for any get-together" width="32%"></a>
+  <a href="https://shazmoghaddam.github.io/hifi-arcade/"><img src="https://raw.githubusercontent.com/ShazMoghaddam/hifi-arcade/main/media/social-preview.jpg" alt="Play Hi-Fi Arcade: retro games in a car dash, a woodgrain TV and a pocket handheld" width="32%"></a>
+</p>
+
 ### [Mathling](https://github.com/ShazMoghaddam/mathling) · maths practice for Key Stage 2 that explains every mistake
 
 A free web app covering the whole Key Stage 2 maths curriculum, Years 3 to 6, built to follow the National Curriculum in England: 210+ skills across place value, the four operations, fractions, decimals and percentages, measurement, shape and angles, statistics, ratio and algebra, and problem solving, plus a Times tables screen. When an answer isn't right, Mathling explains the mistake the child actually made ("you counted each step as 10"), gives a hint and another go, then walks through the method. Right answers get a short line on why, so a lucky guess still teaches something.
@@ -74,6 +96,16 @@ Every skill quotes its programme of study statement word for word, and the DfE's
 **2,300+ questions** · [Play it](https://shazmoghaddam.github.io/hunchy/) · sibling app to Mathling
 
 `JavaScript` `HTML` `CSS` `Service Worker` `Python` `pytest` `GitHub Actions`
+
+### [Hi-Fi Arcade](https://github.com/ShazMoghaddam/hifi-arcade) · bring back the 70s
+
+Four small, Atari-style games that live inside retro hardware: a 70s car dashboard, a woodgrain TV and a pocket handheld. Tune the FM radio, turn the channel knob or press GAME to choose between Lane Runner, Brick Burst, Moon Hop and Chopper, switch looks mid-game, and share your score as a card in the look you played in.
+
+The games are simple on purpose, because the design is the point: each device has its own fonts, layout and colours. Underneath it's modern, plain JavaScript with no dependencies. It installs like an app, plays offline and fits any screen, and automated tests check the games are fair, including an autopilot that lands on 30 different moons.
+
+**4 games · 3 looks** · [Play it](https://shazmoghaddam.github.io/hifi-arcade/) · free, in your browser
+
+`JavaScript` `Canvas` `HTML` `CSS` `Service Worker` `Node.js` `GitHub Actions`
 
 ### [VoltEdge](https://github.com/Moghaddam-Labs/voltedge) · energy intelligence platform
 
@@ -118,6 +150,18 @@ The same charts are a Python package: `pip install bezel-charts`, then one line 
 [Live Studio](https://shazmoghaddam.github.io/bezel-charts/site/) · [npm](https://www.npmjs.com/package/bezel-charts) · [PyPI](https://pypi.org/project/bezel-charts/) · [How I built it](https://dev.to/shazmoghaddam/charts-that-look-finished-the-moment-you-add-them-54jd)
 
 `JavaScript` `Web Components` `SVG` `Python` `pandas` `npm` `PyPI`
+
+### [Bezel Diagram](https://github.com/ShazMoghaddam/bezel-diagram) · a diagram of your repo you can actually trust
+
+[![npm](https://img.shields.io/npm/v/bezel-diagram?label=npm&color=CB3837)](https://www.npmjs.com/package/bezel-diagram)
+
+Turns a repo into one clear picture of how it fits together, with a line of real code behind every arrow. Describe the repo in a short YAML file, or let Claude write the first draft for you to check. It draws the diagram in light and dark for your README, with a plain-English version for screen readers.
+
+As a GitHub Action, it redraws the picture in the same pull request when the YAML changes, and warns you when the diagram may be out of date. Checking and drawing use no AI and send your code nowhere. LedgerLet, PerilMap, VoltEdge and VoltScope all use it.
+
+`npx bezel-diagram` · [See an example](https://github.com/ShazMoghaddam/bezel-diagram#an-example) · [npm](https://www.npmjs.com/package/bezel-diagram)
+
+`TypeScript` `Node.js` `SVG` `YAML` `Claude API` `GitHub Actions` `npm`
 
 ### [Orbs](https://github.com/ShazMoghaddam/orbs) · morphing dot animations for the web
 
@@ -240,6 +284,19 @@ Seven apps on Google Play, all free with no ads. Here are my four favourites:
 A developer field kit with a live site: [dev, decoded.](https://shazmoghaddam.github.io/dev-decoded/) brings plain-English guides to tech acronyms, HTTP status codes and headers and Python errors together with cron and regex explainers and ten printable cheat sheets ([source](https://github.com/ShazMoghaddam/dev-decoded)).
 
 I also design and sell digital products, including generative artwork like KNOK Matrix and Typography Digits, on [Gumroad](https://shazmogh.gumroad.com/), Envato and Lemon Squeezy. Everything is on [my website](https://shazmoghaddam.github.io).
+
+---
+
+## Get involved
+
+Everything here is meant to be read, used and improved, so please dig into the code.
+
+- **Found it useful?** Give the repo a star, or share it with someone it could help. It also helps other people find it.
+- **Spotted something I missed?** A bug, a wrong figure or an unclear explanation: open an issue on that repo. Small things count too.
+- **Know a better way?** Suggestions are welcome, whether it's a new feature or a cleaner approach. For the open-source projects, you can send a pull request too. Each repo's contributing guide explains how.
+- **Want to build something together?** I'm open to collaborating. [Email me](mailto:shaz.moghaddam@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/shazmoghaddam/).
+
+For a security problem, please follow the repo's security policy instead of opening a public issue.
 
 ---
 
